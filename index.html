@@ -99,7 +99,7 @@
                 </div>
                 <h3 class="font-display text-xl font-bold text-white mb-2">Aucune recette trouvée</h3>
                 <p class="text-sm text-zinc-400 mb-6">Aucune recette ne correspond à votre mot-clé. Essayez un autre terme ou affichez tout le carnet.</p>
-                <button onclick="resetSearch()" class="inline-flex items-center gap-2 bg-[#F59E0B] hover:bg-[#D97706] text-[#18181B] font-semibold px-5 py-2.5 rounded-xl text-sm transition-all shadow-md">
+                <button id="btn-ressayer-reccette" class="inline-flex items-center gap-2 bg-[#F59E0B] hover:bg-[#D97706] text-[#18181B] font-semibold px-5 py-2.5 rounded-xl text-sm transition-all shadow-md">
                     Revoir toutes les recettes
                 </button>
             </div>
@@ -125,21 +125,7 @@
                     © 2026 <span class="text-zinc-200 font-semibold">Lhadga</span> — Club Culinaire & Carnet de Recettes.
                 </p>
 
-                <div class="flex flex-wrap items-center justify-center gap-2 bg-[#27272A] px-3 py-2 rounded-xl border border-[#3F3F46]">
-                    <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400 mr-1">Simuler état API :</span>
-                    <button onclick="simulateLoading()" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-[#18181B] hover:bg-zinc-800 text-zinc-300 border border-[#3F3F46] transition-colors">
-                        Chargement
-                    </button>
-                    <button onclick="simulateError('OFFLINE')" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-[#18181B] hover:border-red-500/50 text-red-400 border border-[#3F3F46] transition-colors">
-                        Serveur injoignable
-                    </button>
-                    <button onclick="simulateError('404')" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-[#18181B] hover:border-red-500/50 text-red-400 border border-[#3F3F46] transition-colors">
-                        Introuvable (404)
-                    </button>
-                    <button onclick="simulateError('500')" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-[#18181B] hover:border-red-500/50 text-red-400 border border-[#3F3F46] transition-colors">
-                        Erreur (500)
-                    </button>
-                </div>
+               
             </div>
         </footer>
    

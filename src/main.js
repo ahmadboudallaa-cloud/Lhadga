@@ -104,7 +104,11 @@ function recherche(){
       return element.name.toLowerCase().includes(valeur)
     }) 
      tousCartes.textContent = "";
-
+ if(resultat.length === 0){
+      document.getElementById('emptyState').classList.remove('hidden')
+      
+    }else{
+      document.getElementById('emptyState').classList.add('hidden')
      resultat.forEach((element) => {
     const carte = creerCarte(
         element.image,
@@ -116,9 +120,11 @@ function recherche(){
     );
 
     tousCartes.prepend(carte);
+
+   
 });
     
-  })
+  }})
 }
 
 
@@ -368,4 +374,10 @@ tousCartes.addEventListener("click", (event) => {
   suppRecette(id, btn);
 });
 btnAjoutData.addEventListener("click", addRecette);
+document.getElementById('btn-ressayer-reccette').addEventListener('click' , () =>{
+        afficherRecette()
+        document.getElementById("searchInput").value = ""
+        document.getElementById('emptyState').classList.add('hidden')
+
+      })
 
